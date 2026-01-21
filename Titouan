@@ -1,0 +1,143 @@
+index.html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SYNAPSIS | Architectes de données industrielles</title>
+  <meta name="description" content="Synapsis accompagne les industriels dans l’exploitation de leurs données, l’IA et la performance opérationnelle." />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">SYNAPSIS</div>
+  <nav>
+    <a href="#solutions">Solutions</a>
+    <a href="#method">Méthodologie</a>
+    <a href="#references">Références</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact" class="cta">Audit gratuit</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Connecter l’intelligence humaine<br>à la puissance des données</h1>
+  <p>Nous aidons les industriels à exploiter leurs systèmes, sécuriser leurs données et déployer l’IA sans rupture.</p>
+  <a href="#contact" class="btn-primary">Demander un diagnostic</a>
+</section>
+
+<section id="solutions" class="section">
+  <h2>Nos solutions</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Data & Interopérabilité</h3>
+      <p>Connexion des systèmes industriels, centralisation des flux, fiabilité des données opérationnelles.</p>
+    </div>
+
+    <div class="card">
+      <h3>IA industrielle</h3>
+      <p>Maintenance prédictive, analyse des performances, aide à la décision par modèles IA spécialisés.</p>
+    </div>
+
+    <div class="card">
+      <h3>Cybersécurité industrielle</h3>
+      <p>Audit, sécurisation des environnements OT / IT, conformité et continuité de production.</p>
+    </div>
+
+    <div class="card">
+      <h3>Équipes projets dédiées</h3>
+      <p>Experts data, cloud et industrie intégrés temporairement à vos équipes.</p>
+    </div>
+  </div>
+</section>
+
+<section id="method" class="section dark">
+  <h2>Notre approche</h2>
+
+  <div class="steps">
+    <div class="step">
+      <span>01</span>
+      <h4>Audit terrain</h4>
+      <p>Analyse de vos flux, outils et contraintes industrielles.</p>
+    </div>
+
+    <div class="step">
+      <span>02</span>
+      <h4>Architecture cible</h4>
+      <p>Conception d’une solution robuste, évolutive et sécurisée.</p>
+    </div>
+
+    <div class="step">
+      <span>03</span>
+      <h4>Déploiement contrôlé</h4>
+      <p>Mise en œuvre progressive sans interruption d’activité.</p>
+    </div>
+
+    <div class="step">
+      <span>04</span>
+      <h4>Amélioration continue</h4>
+      <p>Suivi des performances, ajustements et montée en valeur.</p>
+    </div>
+  </div>
+</section>
+
+<section id="references" class="section">
+  <h2>Ils nous font confiance</h2>
+
+  <div class="testimonials">
+    <blockquote>
+      “Synapsis a permis de fiabiliser nos données de production en moins de 3 mois.”
+      <span>— Directeur Industriel, Hauts-de-France</span>
+    </blockquote>
+
+    <blockquote>
+      “Une équipe autonome qui comprend les contraintes du terrain.”
+      <span>— DSI, secteur logistique</span>
+    </blockquote>
+  </div>
+</section>
+
+<section id="blog" class="section dark">
+  <h2>L’Atelier 4.0</h2>
+  <p class="subtitle">Décryptages, retours terrain et bonnes pratiques industrielles.</p>
+
+  <div class="blog-cards">
+    <article>
+      <h4>IA industrielle : par où commencer sans risque ?</h4>
+      <p>Les erreurs fréquentes des projets IA en usine.</p>
+    </article>
+
+    <article>
+      <h4>Cybersécurité OT : les angles morts</h4>
+      <p>Pourquoi les environnements industriels sont les plus exposés.</p>
+    </article>
+
+    <article>
+      <h4>Data industrielle : chaos ou levier stratégique ?</h4>
+      <p>Comment transformer des silos en avantage compétitif.</p>
+    </article>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <h2>Parlons de vos enjeux</h2>
+  <p>Un expert vous recontacte sous 48h.</p>
+
+  <form>
+    <input type="text" placeholder="Nom & Prénom" required>
+    <input type="email" placeholder="Email professionnel" required>
+    <input type="text" placeholder="Entreprise">
+    <textarea placeholder="Votre problématique"></textarea>
+    <button type="submit">Demander un audit</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 SYNAPSIS — Architectes de données industrielles</p>
+</footer>
+
+</body>
+</html>
